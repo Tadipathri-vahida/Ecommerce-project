@@ -1,0 +1,170 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+.main{
+    height:500px;
+    background-color: black;
+    color:white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid black;
+    flex-direction: column;
+    gap:20px;
+    margin-bottom: 30px;
+}
+.main button{
+    background-color:orange;
+    color:black;
+    padding:15px 20px;
+    border-radius: 20px;
+    font-weight: bolder;
+}
+.a{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin-top: 20px;
+}
+img:hover{
+    height:280px;
+    width:280px;
+    transition: 2s;
+}
+.b{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin-top:50px;
+  
+}
+.c{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin-top: 50px;
+}
+img{
+    height:100px;
+    width:100px;
+    box-shadow: 0 0 10px black;
+  border-radius: 10px;
+  height:250px;
+  width:250px;
+  padding: 10px;
+}
+.main img{
+    height:30px;
+    width:30px;
+    position:relative;
+    bottom:60px;
+    left:155px; 
+}
+.main p{
+    font-weight:bolder;
+    font-size:x-large;
+}
+.product{
+    background-color: orange;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom:30px;
+}
+.d button{
+    background-color: orange;
+    color:black;
+    padding:10px 25px;
+    border-radius: 20px;
+   font-size:large;
+    border: none;
+    font-style: italic;
+    margin-left: 60px;
+    margin-top: 10px;;
+}
+.d button:hover{
+    color: white;
+}
+.d{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    row-gap:40px;
+    column-gap:200px;;
+}
+.d h3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: xx-large;
+}
+.f{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: 2px solid black;
+    border-radius: 10px;
+    width:50%;
+    margin-left:400px;
+    padding:25px;
+    line-height:40px;
+}
+.f button{
+    background-color: orange;
+    color: black;
+    padding:10px 20px;
+    border-radius: 20px;
+    border: none;
+    font-size: large;
+}
+.g{
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+}
+
+.h label{
+    margin-left:20px;
+    width:30%;
+    margin-top: 10px;
+    display: inline-block;
+}
+.h input{
+    width:50%;
+}
+.h input:hover{
+    border-color: black;
+}
+.h button{
+    background-color: orange;
+    color: black;
+    padding:10px 5px;
+    border-radius: 30px;
+    margin-left:100px;
+}
+.i{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width:30%;
+}
+.i button{
+    padding:10px 10px;
+    background-color: orange;
+    color:black;
+    border-radius: 50px;
+    margin-left:50px;
+}
+.j h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} .i h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left:40px;
+}

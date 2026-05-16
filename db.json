@@ -1,0 +1,190 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "samsung",
+      "category": "Mobiles",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi40IGmPvuizWIkwPbwgnRbyUupedhtxpe2w&s",
+      "price": 20000,
+      "description": "Samsung Galaxy A15 5G (Blue, 8GB, 128GB Storage) | 50 MP Main Camera | Android 14 with One UI 6.0 | 16GB Expandable RAM | MediaTek Dimensity 6100+ | 5000 mAh Battery",
+      "ratings": 4.5
+    },
+    {
+      "id": "2",
+      "name": "Dell laptop",
+      "category": "Laptop",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTa2VsXT6P6FCi20Thrx4yaZTBJSHIrVzDxQ&s",
+      "price": 30000,
+      "description": "New Microsoft Surface Laptop (7th Edition) - Windows 11 Home Copilot + PC - 13.8” LCD PixelSense Touchscreen - Qualcomm Snapdragon X Elite (12 Core) - 16GB RAM - 1TB SSD - Graphite - ZXX-00059",
+      "ratings": 4.5
+    },
+    {
+      "id": "3",
+      "name": "Headset",
+      "category": "Bluetooth",
+      "image": "https://m.media-amazon.com/images/I/6144+3nBNhL.jpg",
+      "price": 20000,
+      "description": "Logitech H390 Wired Headset for PC/Laptop, Stereo Headphones with Noise Cancelling Microphone, USB-A, in-Line Controls, Works with Chromebook - Graphite",
+      "ratings": 3.5
+    },
+    {
+      "id": "4",
+      "name": "watch",
+      "category": "watch",
+      "image": "https://m.media-amazon.com/images/I/616jllf33ZL._AC_UY1000_.jpg",
+      "price": 20000,
+      "description": "OLEVS Mens Chronograph Watch Gold Silver Stainless Steel Chain Quartz Wrist Watches Business Dress Waterproof Luminous Date Watch",
+      "ratings": 4.5
+    },
+    {
+      "id": "5",
+      "name": "shoes",
+      "category": "shoes",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgJ3YCAJA4nxQpJuYwAsYo86XMwCLigQsIQg&s",
+      "price": 5000,
+      "description": "BRUTON EVA Lite Sport Shoes Running Shoes for Men- Blue",
+      "rating": 4.5
+    },
+    {
+      "id": "6",
+      "name": "goggles",
+      "category": "goggles",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmS1Ysub_q4Po2LARaiDr3eK33GYMEtixY9A&s",
+      "price": 2000,
+      "description": "Woofy Pet Sunglasses Classic Style Round Shape Reflection Eye Wear UV Protection Goggles Sunglasses Ideal for Cat and Dogs - Gold and Black (Pack of 1)",
+      "rating": 4.5
+    },
+    {
+      "id": "7",
+      "name": "fruits",
+      "category": "fruits",
+      "image": "https://i.etsystatic.com/34399975/r/il/3f9865/7575068716/il_fullxfull.7575068716_97t5.jpg",
+      "price": 250,
+      "description": "Red Apples ",
+      "rating": 4.5
+    },
+    {
+      "id": "8",
+      "name": "vegetables",
+      "category": "vegetables",
+      "image": "https://i.etsystatic.com/12654224/r/il/8f133f/7294998687/il_1588xN.7294998687_j6jg.jpg",
+      "price": 100,
+      "description": "16 Carrots ",
+      "ratings": 3.5
+    },
+    {
+      "id": "9",
+      "name": "milk",
+      "category": "poultry",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQJMNj9dl-_19pFYQZGASN-8ROtGHjh2ER4Dn5bpX508Sry3TdxT-6QDWpNhrQ47yLdg8PD3eLb2NlVZSW2xw_j4dsX0tGiBjFcQQPKDqFGJLbbo5FAXaPsew",
+      "price": 50,
+      "description": "Mother Dairy Full Cream Milk Pouch",
+      "ratings": 3.5
+    }
+  ],
+  "orders": [
+    {
+      "productId": "2",
+      "productname": "Dell laptop",
+      "productprice": 30000,
+      "productquantity": 1,
+      "productimage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTa2VsXT6P6FCi20Thrx4yaZTBJSHIrVzDxQ&s",
+      "productratings": 4.5,
+      "customer": {
+        "name": "vahida",
+        "email": "vahidatadipathri@gmail.com",
+        "phone": "123456789",
+        "address": "atp"
+      },
+      "date": "4/1/2026",
+      "status": "pending",
+      "id": "mxI5QH6BT1o"
+    },
+    {
+      "productId": "2",
+      "productname": "Dell laptop",
+      "productprice": 30000,
+      "productquantity": 1,
+      "productimage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTa2VsXT6P6FCi20Thrx4yaZTBJSHIrVzDxQ&s",
+      "productratings": 4.5,
+      "customer": {
+        "name": "dilshad",
+        "email": "a@gmail.com",
+        "phone": "12345567",
+        "address": "atp"
+      },
+      "date": "4/1/2026",
+      "status": "pending",
+      "id": "75dwBDsFxU0"
+    },
+    {
+      "productId": "8",
+      "productname": "vegetables",
+      "productprice": 100,
+      "productquantity": 1,
+      "productimage": "https://i.etsystatic.com/12654224/r/il/8f133f/7294998687/il_1588xN.7294998687_j6jg.jpg",
+      "productratings": 3.5,
+      "customer": {
+        "name": "abc",
+        "email": "b@gamil.com",
+        "phone": "45678932",
+        "address": "atp"
+      },
+      "date": "4/1/2026",
+      "status": "pending",
+      "id": "WWfOiKIKjBo"
+    },
+    {
+      "productId": "4",
+      "productname": "watch",
+      "productprice": 20000,
+      "productquantity": 1,
+      "productimage": "https://m.media-amazon.com/images/I/616jllf33ZL._AC_UY1000_.jpg",
+      "productratings": 4.5,
+      "customer": {
+        "name": "rasool",
+        "email": "",
+        "phone": "",
+        "address": ""
+      },
+      "date": "4/1/2026",
+      "status": "pending",
+      "id": "GYIDgdMNeCw"
+    },
+    {
+      "productId": "3",
+      "productname": "Headset",
+      "productprice": 40000,
+      "productquantity": 2,
+      "productimage": "https://m.media-amazon.com/images/I/6144+3nBNhL.jpg",
+      "productratings": 3.5,
+      "customer": {
+        "name": "jameela",
+        "email": "vahidatadipathri@gmail.com",
+        "phone": "906483992",
+        "address": "atp"
+      },
+      "date": "4/11/2026",
+      "status": "pending",
+      "id": "OqInlYCDjLM"
+    },
+    {
+      "productId": "2",
+      "productname": "Dell laptop",
+      "productprice": 60000,
+      "productquantity": 2,
+      "productimage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTa2VsXT6P6FCi20Thrx4yaZTBJSHIrVzDxQ&s",
+      "productratings": 4.5,
+      "customer": {
+        "name": "vahida",
+        "email": "a@gmail.com",
+        "phone": "123456789",
+        "address": "ap"
+      },
+      "date": "5/16/2026",
+      "status": "pending",
+      "id": "c5O6DriJgyA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

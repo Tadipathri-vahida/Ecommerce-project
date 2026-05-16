@@ -1,0 +1,20 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+.footer{
+    display: flex;
+    align-items:top;
+    padding-top: 30px;
+    justify-content: space-evenly;
+    height:380px;
+    background-color: orange;
+    margin-top: 20px;
+}
+
+
+.footer li{
+    font-weight: bolder;
+    font-size: larger;
+    list-style-type:circle;
+}
